@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T11:10:16Z",
+  "updated_at": "2026-12-02T07:02:44Z",
   "yandex_public_url": "https://disk.yandex.ru/d/oWlbn5ZVhepCMA",
   "tracks": [
     {
@@ -1331,6 +1331,27 @@
       "irregular": 0,
       "breaks": [],
       "yandex_name": "3-5 SOUNDS OF CUBA - Sientalo pero no lo pares-318ae84840cd0ce6f6dadc242ba1e35e.mp3"
+    },
+    {
+      "id": 145,
+      "md5": "ae3bb769c1719e665f42fbf4b0d359d1",
+      "filename": "d12-1 Papucho y Manana Club - Somos una bomba (feat. Yasser Ramos).mp3",
+      "title": "Somos una bomba (feat. Yasser Ramos)",
+      "artist": "Papucho y Manana Club",
+      "duration_sec": 262.0,
+      "file_size": 8401023,
+      "enabled": true,
+      "source_kind": "yandex",
+      "has_mirror": true,
+      "has_yandex": true,
+      "bpm": 180.0,
+      "bpm_raw": 90.0,
+      "phase_offset": 0,
+      "origin_sec": 0.02,
+      "engine": "tempocnn-phone",
+      "irregular": 0,
+      "breaks": [],
+      "yandex_name": "d12-1 Papucho y Manana Club - Somos una bomba (feat. Yasser Ramos)-ae3bb769c1719e665f42fbf4b0d359d1.mp3"
     },
     {
       "id": 92,
