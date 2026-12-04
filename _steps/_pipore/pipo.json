@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-04T04:52:29Z",
+  "updated_at": "2026-12-04T04:53:11Z",
   "yandex_public_url": "https://disk.yandex.ru/d/oWlbn5ZVhepCMA",
   "tracks": [
     {
@@ -934,9 +934,9 @@
     {
       "id": 88,
       "md5": "aa24e4aa262f9d3e3711297b5fa9c539",
-      "filename": "2-3 Wampi & Los Van Van - Chacha.mp3",
+      "filename": "Chacha.mp3",
       "title": "Chacha",
-      "artist": "Wampi & Los Van Van",
+      "artist": "<unknown>",
       "duration_sec": 235.0,
       "file_size": 7450413,
       "enabled": true,
@@ -950,7 +950,7 @@
       "engine": "comb",
       "irregular": 0,
       "breaks": [],
-      "yandex_name": "2-3 Wampi & Los Van Van - Chacha-aa24e4aa262f9d3e3711297b5fa9c539.mp3"
+      "yandex_name": "Chacha-aa24e4aa262f9d3e3711297b5fa9c539.mp3"
     },
     {
       "id": 99,
