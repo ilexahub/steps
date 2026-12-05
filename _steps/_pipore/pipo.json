@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-04T05:56:56Z",
+  "updated_at": "2026-12-05T17:05:14Z",
   "yandex_public_url": "https://disk.yandex.ru/d/oWlbn5ZVhepCMA",
   "tracks": [
     {
@@ -396,7 +396,7 @@
       "bpm": 164.0,
       "bpm_raw": 164.1,
       "phase_offset": 7,
-      "origin_sec": 0.36000357668007676,
+      "origin_sec": 0.36,
       "engine": "comb",
       "irregular": 0,
       "breaks": [],
