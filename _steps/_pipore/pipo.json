@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05T17:05:14Z",
+  "updated_at": "2026-12-05T17:06:06Z",
   "yandex_public_url": "https://disk.yandex.ru/d/oWlbn5ZVhepCMA",
   "tracks": [
     {
@@ -394,10 +394,10 @@
       "has_mirror": true,
       "has_yandex": true,
       "bpm": 164.0,
-      "bpm_raw": 164.1,
+      "bpm_raw": 164.0,
       "phase_offset": 7,
-      "origin_sec": 0.36,
-      "engine": "comb",
+      "origin_sec": 0.24,
+      "engine": "tempocnn-phone",
       "irregular": 0,
       "breaks": [],
       "yandex_name": "2_5321381372126866901-841e2f0ed6e0723332a696a2dee99e1a.mp3"
